@@ -44,6 +44,18 @@ The easy way to program the EEPROM is by using the python programmer interface t
   * pyserial
 
 Download the Programmer Interface from the repository, and run `python3.9 ProgrammerUI.py` for the GUI version.
+It should look something like this:<br />
+![Programmer Interface Screenshot](https://github.com/tristanvandeweg/z80/blob/master/img/pyprogui.png)
 
+### Connecting
+To connect to the Arduino click on the 'Settings' button, a menu like this should pop up:<br />
+![Settings Menu Screenshot](https://github.com/tristanvandeweg/z80/blob/master/img/pyprogui_settings.png)<br />
+The baud rate should be set to 19200 and the port is either `/dev/ttyUSB0` or `/dev/ttyACM0`, you can then click the 'Connect to serial port' button and it the connection was successful the window should automatically close.
 
-## Connecting
+### Commands
+* **Writing**
+  * To write to the EEPROM select the binary file that you want to upload using the 'Select File' button
+  * Click the 'Write' button to write the binary file to the EEPROM
+* **Reading**
+  * To read from the EEPROM click the 'READ' button and ~1-2 seconds later a window showing the contents should show up.
+![Output Screenshot](https://github.com/tristanvandeweg/z80/blob/master/img/pyprogui_readout.png)
