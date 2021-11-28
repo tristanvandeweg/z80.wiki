@@ -45,4 +45,5 @@ The easy way to program the EEPROM is by using the python programmer interface t
 
 Download the Programmer Interface from the repository, and run `python3.9 ProgrammerUI.py` for the GUI version.
 
+
 ## Connecting
