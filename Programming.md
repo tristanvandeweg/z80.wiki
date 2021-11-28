@@ -57,5 +57,5 @@ The baud rate should be set to 19200 and the port is either `/dev/ttyUSB0` or `/
   * To write to the EEPROM select the binary file that you want to upload using the 'Select File' button
   * Click the 'Write' button to write the binary file to the EEPROM
 * **Reading**
-  * To read from the EEPROM click the 'READ' button and ~1-2 seconds later a window showing the contents should show up.
+  * To read from the EEPROM click the 'READ' button and ~1-2 seconds later a window showing the contents should show up.<br />
 ![Output Screenshot](https://github.com/tristanvandeweg/z80/blob/master/img/pyprogui_readout.png)
