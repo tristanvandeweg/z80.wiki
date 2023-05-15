@@ -19,7 +19,7 @@ These are some serial consoles that support sending hex. The Serial Monitor from
 ### Connecting
 
 **Using moserial** <br />
-Use the 'Port Setup' button to set the baud rate to 19200 and set the device to `/dev/ttyUSB0` or `/dev/ttyACM0`, if that doesn't work check if the Arduino is on another port. <br />
+Use the 'Port Setup' button to set the baud rate to 115200 and set the device to `/dev/ttyUSB0` or `/dev/ttyACM0` (for Linux), if that doesn't work check if the Arduino is on another port. <br />
 Now connect to the Arduino using the 'Connect' button, if the connection was successful you should see 'OPEN' in the bottom left corner of the moserial window. <br />
 You can send commands to the Arduino by changing the 'ASCII' setting next to the Send button to 'HEX' and typing your command into the '*Outgoing*' text field.
 
@@ -50,7 +50,7 @@ It should look something like this:<br />
 ### Connecting
 To connect to the Arduino click on the 'Settings' button, a menu like this should pop up:<br />
 ![Settings Menu Screenshot](https://github.com/tristanvandeweg/z80/blob/master/img/pyprogui_settings.png)<br />
-The baud rate should be set to 19200 and the port is either `/dev/ttyUSB0` or `/dev/ttyACM0`, you can then click the 'Connect to serial port' button and it the connection was successful the window should automatically close.
+The baud rate should be set to 115200 and the port is either `/dev/ttyUSB0` or `/dev/ttyACM0` (for Linux), you can then click the 'Connect to serial port' button and it the connection was successful the window should automatically close.
 
 ### Commands
 * **Writing**
@@ -59,3 +59,8 @@ The baud rate should be set to 19200 and the port is either `/dev/ttyUSB0` or `/
 * **Reading**
   * To read from the EEPROM click the 'READ' button and ~1-2 seconds later a window showing the contents should show up.<br />
 ![Output Screenshot](https://github.com/tristanvandeweg/z80/blob/master/img/pyprogui_readout.png)
+
+
+### Troubleshooting
+* **Programmer keeps 'waiting for z80 to enter high-impedance state'** <br />
+Check if the z80 clock is set to the 1MHz oscillator or the adjustable 555 clock with a reasonable clock speed. If the clock is really slow or set to the manual button the z80 won't allow the USB programmer access to the data, address and control busses, causing it to wait forever/really long.
